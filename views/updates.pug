@@ -1,0 +1,17 @@
+doctype html
+html
+    head
+        title= title
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Add a Pet
+        form(action="/update-cobj" method="POST")
+            label(for="name") Name
+            input(type="text" id="name" name="name" required)
+            label(for="species") Species
+            input(type="text" id="species" name="species")
+            label(for="bio") Bio
+            textarea(id="bio" name="bio")
+            button(type="submit") Create pet
+        a(href="/") Return to the homepage
